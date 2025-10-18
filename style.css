@@ -1,0 +1,40 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+}
+
+.calculator {
+  max-width: 400px;
+  margin: 20px auto;
+  background-color: #D8D8D8;
+  padding: 14px;
+}
+
+.display {
+  height: 80px;
+  background-color: aliceblue;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  align-items: end;
+  padding: 4px;
+}
+
+#prev, #current {
+  font-size: 2rem;
+}
+
+.keys {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  gap: 8px;
+}
+
+.key {
+  height: 40px;
+}
+
